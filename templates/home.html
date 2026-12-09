@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}Home | Bug Tracker{% endblock %}
+{% block content %}
+<div class="p-4 bg-white rounded shadow-sm mb-4">
+    <h1>Bug Tracker</h1>
+    <p class="lead">Report software bugs, assign them to developers and track them until they are fixed.</p>
+    <a href="{% url 'bug_create' %}" class="btn btn-primary">Report a Bug</a>
+    <a href="{% url 'bug_list' %}" class="btn btn-outline-secondary">View All Bugs</a>
+</div>
+
+<div class="row text-center">
+    <div class="col">
+        <div class="p-3 bg-white rounded shadow-sm"><h2>{{ total_bugs }}</h2>Total Bugs</div>
+    </div>
+    <div class="col">
+        <div class="p-3 bg-white rounded shadow-sm"><h2>{{ open_bugs }}</h2>Open</div>
+    </div>
+    <div class="col">
+        <div class="p-3 bg-white rounded shadow-sm"><h2>{{ fixed_bugs }}</h2>Fixed</div>
+    </div>
+</div>
+{% endblock %}
