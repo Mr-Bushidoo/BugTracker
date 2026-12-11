@@ -1,0 +1,30 @@
+[
+  {"model": "accounts.developer", "pk": 1, "fields": {"name": "Faheem Faisal Ariyan", "email": "ariyan@example.com", "role": "backend"}},
+  {"model": "accounts.developer", "pk": 2, "fields": {"name": "Gourav Paul", "email": "gourav@example.com", "role": "frontend"}},
+  {"model": "accounts.developer", "pk": 3, "fields": {"name": "Md. Omar Hasib", "email": "omar@example.com", "role": "backend"}},
+  {"model": "accounts.developer", "pk": 4, "fields": {"name": "Fatema Ismail Keya", "email": "keya@example.com", "role": "tester"}},
+
+  {"model": "bugs.project", "pk": 1, "fields": {"name": "Online Shop Website", "description": "E-commerce site for selling gadgets."}},
+  {"model": "bugs.project", "pk": 2, "fields": {"name": "Student Portal", "description": "Portal where students see results and update profiles."}},
+
+  {"model": "bugs.bug", "pk": 1, "fields": {
+    "title": "Login page shows Error 500",
+    "description": "Entering a wrong password crashes the login page with a server error instead of showing a message.",
+    "priority": "high", "status": "open", "screenshot": "screenshots/login_error.png",
+    "created_at": "2026-12-08T10:00:00Z", "project": 2, "assigned_to": 1}},
+  {"model": "bugs.bug", "pk": 2, "fields": {
+    "title": "Cart total shows 0",
+    "description": "After adding items to the cart, the total amount stays 0.00.",
+    "priority": "high", "status": "in_progress", "screenshot": "screenshots/cart_total.png",
+    "created_at": "2026-12-08T11:00:00Z", "project": 1, "assigned_to": 3}},
+  {"model": "bugs.bug", "pk": 3, "fields": {
+    "title": "Profile photo upload fails",
+    "description": "Uploading a profile photo larger than 1 MB gives an error.",
+    "priority": "medium", "status": "open", "screenshot": "screenshots/profile_upload.png",
+    "created_at": "2026-12-08T12:00:00Z", "project": 2, "assigned_to": 2}},
+  {"model": "bugs.bug", "pk": 4, "fields": {
+    "title": "Footer links overlap on mobile",
+    "description": "On small screens the footer links overlap each other.",
+    "priority": "low", "status": "fixed", "screenshot": "",
+    "created_at": "2026-12-08T13:00:00Z", "project": 1, "assigned_to": 4}}
+]
