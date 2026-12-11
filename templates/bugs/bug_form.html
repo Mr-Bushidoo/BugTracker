@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}{% if object %}Edit Bug{% else %}Report Bug{% endif %} | Bug Tracker{% endblock %}
+{% block content %}
+<div class="p-4 bg-white rounded shadow-sm">
+    <h2>{% if object %}Edit Bug{% else %}Report a New Bug{% endif %}</h2>
+
+    {# enctype is needed so the screenshot image can be uploaded #}
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn btn-primary">Save</button>
+        <a href="{% url 'bug_list' %}" class="btn btn-outline-secondary">Cancel</a>
+    </form>
+</div>
+{% endblock %}
